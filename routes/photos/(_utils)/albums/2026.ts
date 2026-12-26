@@ -4,8 +4,7 @@ export const Daily2026: Album = {
 	name: "A Photo Every Day 2026",
 	slug: "2026",
 	dates: "2026",
-	description:
-		`A photo (nearly) every day in 2026. Continuing on from where I left off in [2025](\/photos\/2025). This project is a way for me to document my year, improve my photography skills, and share my perspective with others.`,
+	description: `A photo (nearly) every day in 2026. Continuing on from where I left off in [2025](\/photos\/2025). This project is a way for me to document my year, improve my photography skills, and share my perspective with others.`,
 	fullWidth: true,
 	photos: [
 		{
@@ -1241,6 +1240,268 @@ export const Daily2026: Album = {
 		{
 			src: "20261028-_DSC9932.jpg",
 			slug: "2026-10-28",
+		},
+		{
+			src: "20261029-_87A1562.jpg",
+			slug: "2026-10-29",
+			noLicense: true,
+		},
+		{
+			src: "20261030-_87A1603-Pano.jpg",
+			slug: "2026-10-30",
+			noLicense: true,
+			timezone: "Asia/Kuala_Lumpur",
+		},
+		{
+			src: "20261031-_DSC9987.jpg",
+			slug: "2026-10-31",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261101-_87A1743.jpg",
+			slug: "2026-11-01",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261101-_87A1866.jpg",
+			slug: "2026-11-02",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261103-_DSC0602.jpg",
+			slug: "2026-11-03",
+			noLicense: true,
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261104-_87A2766.jpg",
+			slug: "2026-11-04",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261105-_87A3316.jpg",
+			slug: "2026-11-05",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261106-_87A3821.jpg",
+			slug: "2026-11-06",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261107-_87A4074.jpg",
+			slug: "2026-11-07",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261107-_87A4325.jpg",
+			slug: "2026-11-08",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261108-_87A4649.jpg",
+			slug: "2026-11-09",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261110-_87A4957.jpg",
+			slug: "2026-11-10",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261110-_87A5070.jpg",
+			slug: "2026-11-11",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261111-_87A5526.jpg",
+			slug: "2026-11-12",
+			timezone: "Pacific/Auckland",
+			noLicense: true,
+		},
+		{
+			src: "20261113-_87A6971.jpg",
+			slug: "2026-11-13",
+			timezone: "Pacific/Auckland",
+			noLicense: true,
+		},
+		{
+			src: "20261114-_87A7091.jpg",
+			slug: "2026-11-14",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261114-_87A7295.jpg",
+			slug: "2026-11-15",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261115-_87A7364.jpg",
+			slug: "2026-11-16",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261116-_87A7553.jpg",
+			slug: "2026-11-17",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261117-_87A7644.jpg",
+			slug: "2026-11-18",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261119-_87A8014.jpg",
+			slug: "2026-11-19",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261120-_DSC1177-Duplicate.jpg",
+			slug: "2026-11-20",
+			timezone: "Pacific/Auckland",
+		},
+		{
+			src: "20261121-_DSC1365.jpg",
+			slug: "2026-11-21",
+			timezone: "Pacific/Auckland",
+			noLicense: true,
+		},
+		{
+			src: "20261122-_DSC1379.jpg",
+			slug: "2026-11-22",
+		},
+		{
+			src: "20261123-_DSC1392.jpg",
+			slug: "2026-11-23",
+		},
+		{
+			src: "20261124-_DSC1405.jpg",
+			slug: "2026-11-24",
+		},
+		{
+			src: "20261125-_DSC1413.jpg",
+			slug: "2026-11-25",
+		},
+		{
+			src: "20261126-_DSC1449.jpg",
+			slug: "2026-11-26",
+		},
+		{
+			src: "20261127-_DSC1505.jpg",
+			slug: "2026-11-27",
+		},
+		{
+			src: "20261128-_DSC1541.jpg",
+			slug: "2026-11-28",
+		},
+		{
+			src: "20261129-_DSC1548.jpg",
+			slug: "2026-11-29",
+		},
+		{
+			src: "20261130-_DSC1563-Duplicate.jpg",
+			slug: "2026-11-30",
+		},
+		{
+			src: "20261201-_DSC1647.jpg",
+			slug: "2026-12-01",
+		},
+		{
+			src: "20261202-_DSC1684.jpg",
+			slug: "2026-12-02",
+		},
+		{
+			src: "20261203-_DSC1696.jpg",
+			slug: "2026-12-03",
+		},
+		{
+			src: "20261204-_DSC1701.jpg",
+			slug: "2026-12-04",
+		},
+		{
+			src: "20261205-_DSC1725.jpg",
+			slug: "2026-12-05",
+		},
+		{
+			src: "20261206-_DSC1735.jpg",
+			slug: "2026-12-06",
+		},
+		{
+			src: "20261207-_DSC1763.jpg",
+			slug: "2026-12-07",
+		},
+		{
+			src: "20261208-_DSC1798.jpg",
+			slug: "2026-12-08",
+		},
+		{
+			src: "20261209-_DSC1800.jpg",
+			slug: "2026-12-09",
+		},
+		{
+			src: "20261210-_DSC1806.jpg",
+			slug: "2026-12-10",
+		},
+		{
+			src: "20261211-_DSC1831.jpg",
+			slug: "2026-12-11",
+		},
+		{
+			src: "20261212-_DSC1959.jpg",
+			slug: "2026-12-12",
+		},
+		{
+			src: "20261213-_DSC2139.jpg",
+			slug: "2026-12-13",
+		},
+		{
+			src: "20261214-_87A8060.jpg",
+			slug: "2026-12-14",
+		},
+		{
+			src: "20261215-_DSC2167.jpg",
+			slug: "2026-12-15",
+			noLicense: true,
+		},
+		{
+			src: "20261216-_DSC2170.jpg",
+			slug: "2026-12-16",
+		},
+		{
+			src: "20261217-_DSC2224.jpg",
+			slug: "2026-12-17",
+		},
+		{
+			src: "20261218-_DSC2239.jpg",
+			slug: "2026-12-18",
+		},
+		{
+			src: "20261219-_87A8088.jpg",
+			slug: "2026-12-19",
+		},
+		{
+			src: "20261220-_DSC2265.jpg",
+			slug: "2026-12-20",
+		},
+		{
+			src: "20261221-_DSC2294.jpg",
+			slug: "2026-12-21",
+		},
+		{
+			src: "20261222-_DSC2305.jpg",
+			slug: "2026-12-22",
+		},
+		{
+			src: "20261223-_87A8113.jpg",
+			slug: "2026-12-23",
+		},
+		{
+			src: "20261224-_87A8183.jpg",
+			slug: "2026-12-24",
+		},
+		{
+			src: "20261225-_87A8255.jpg",
+			slug: "2026-12-25",
 		},
 	],
 };

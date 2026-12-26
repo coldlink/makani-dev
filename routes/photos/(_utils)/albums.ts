@@ -17,7 +17,9 @@ export type Photo = {
 	timezone?:
 		| "Europe/Amsterdam"
 		| "Europe/London"
+		| "Asia/Kuala_Lumpur"
 		| "Asia/Tokyo"
+		| "Pacific/Auckland"
 		| "+01:00"; // used to manually fix timezone where the camera was set to the wrong timezone
 	noLicense?: boolean;
 	panorama?: boolean; // if true, the photo is a panorama and should be displayed as such
@@ -82,14 +84,9 @@ export const findPhotoInAlbum = (
  * @returns {Promise<Tags>} - Metadata object. TODO: Validate this.
  */
 export const getPhotoExif = async (photo: Photo): Promise<Tags> => {
-	const tags = await ExifReader.load(
-		getImagorUrl(
-			`fit-in/1x1/${photo.src}`,
-		),
-		{
-			includeUnknown: true,
-		},
-	);
+	const tags = await ExifReader.load(getImagorUrl(`fit-in/1x1/${photo.src}`), {
+		includeUnknown: true,
+	});
 
 	return tags;
 };
